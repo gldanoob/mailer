@@ -1,0 +1,8 @@
+prompt.txt
+.env
+*.db
+*.db-shm
+*.db-wal
+__pycache__/
+.venv/
+reasoning.txt
